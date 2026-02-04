@@ -54,5 +54,7 @@ XtsClient/
 Ravish Kumar Tiwari  
 Final Year B.Tech Student, Supreme Knowledge Foundation Group of Institutions
 
+- Phone: 9616812604
+- Email: Ravish.tiwari2024@gmail.com
 - Portfolio: https://rtiwari.netlify.app/
 - LinkedIn: https://www.linkedin.com/in/ravish-kumar-tiwari/
