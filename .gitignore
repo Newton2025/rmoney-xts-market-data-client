@@ -1,0 +1,36 @@
+# Build outputs
+bin/
+obj/
+*.dll
+*.exe
+*.pdb
+
+# Environment and secrets
+.env
+*.env
+
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+
+# IDE
+.idea/
+.vscode/
+*.swp
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Markdown files (except README)
+*.md
+!README.md
+
+# Temp files
+*.tmp
+*.temp
+*.log
+*.cache
